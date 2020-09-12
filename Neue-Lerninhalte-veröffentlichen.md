@@ -26,9 +26,7 @@ https://learn2code-hska.web.app/Front-End-Webentwicklung/React/Props
 
 ```
 Lektionen
-.. Frontend-Web-Entwicklung.md
 .. Frontend-Web-Entwicklung
-.. .. React.md                     
 .. .. React
 .. .. .. Props
 .. .. .. .. lecture.zip
