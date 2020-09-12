@@ -39,8 +39,7 @@ Lektionen
 
 [`Typ: Markdown Datei`](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-* Beschreibungen neuer **Themen** müssen in der Root-Ebene und
-* Beschreibungen neuer **Technologien** unterhalb des zugehörigen Themas abgelegt werden.
+* Beschreibungen neuer **Themen** sind in der Root-Ebene und **Technologien** unterhalb des zugehörigen Themas abzulegen.
 * Beschreibungen neuer **Lektionen** müssen unterhalb der zugehörigen Technologie in einem Ordner mit dem Namen der Lektion abgelegt werden. 
 * Der jeweilige **Dateiname** sollte zur besseren Lesbarkeit identisch mit dem **pathTitle** sein.
 * Der **pathTitle** muss identisch mit dem zugehörigen Ordner sein. _z.B. das Thema Datenbanken in der Datei datenbanken.md muss den pathTitle datenbanken haben und die zugehörigen Technologien müssen im Ordner datenbanken liegen._
