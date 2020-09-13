@@ -1,3 +1,3 @@
 # Welcome to the learnToCode wiki!
 
-> Inhalte tbd
+![](https://github.com/fabianhinz/learnToCode/blob/master/Konzept/Architektur.png)
