@@ -6,6 +6,6 @@
 
 ___
 
-Das Wiki wird genutzt um den Zusammenhang der Lerninhalte, des Katalogs und der Plattform zu verdeutlichen. Darüber hinaus ist im Abschnitt `Neue Lerninhalte veröffentlichen` eine Anleitung hinterlegt. Folgendes Schaubild stellt die wichtigsten Pfeiler der Lernplattform zusammenhängend dar. Sowohl Lerninhalte wie auch die Lernplattform selbst sind in diesem Repository versioniert. Externe Dienste umfassen GitHub, StackBlitz und Firebase. 
+Das Wiki wird genutzt um den [`Zusammenhang der Lerninhalte, des Katalogs und der Plattform`](https://github.com/fabianhinz/learnToCode/wiki/Lerninhalte,-Katalog-und-Plattform)  zu verdeutlichen. Darüber hinaus ist im Abschnitt [`Neue Lerninhalte veröffentlichen`](https://github.com/fabianhinz/learnToCode/wiki/Neue-Lerninhalte-ver%C3%B6ffentlichen) eine Anleitung hinterlegt. Folgendes Schaubild stellt die wichtigsten Pfeiler der Lernplattform zusammenhängend dar. Sowohl Lerninhalte wie auch die Lernplattform selbst sind in diesem Repository versioniert. Externe Dienste umfassen GitHub, StackBlitz und Firebase. 
 
 ![](https://github.com/fabianhinz/learnToCode/blob/master/Konzept/Architektur.png)
