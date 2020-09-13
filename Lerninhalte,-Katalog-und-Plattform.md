@@ -65,12 +65,12 @@ Lektionen/
 * Dateinamen sind kleinzuschreiben, Ordnernamen groß.
 
 #### Thema
-* Beschreibungen neuer Themen sind auf Root-Ebene abzulegen. Analog zu jedem Thema sollte es einen Ordner geben, welcher die Beschreibungen zugehöriger Technologien und Lektionen enthält.
+* Beschreibungen neuer **Themen** sind auf Root-Ebene abzulegen. Analog zu jedem Thema sollte es einen Ordner geben, welcher die Beschreibungen zugehöriger Technologien und Lektionen enthält.
 * Der **pathTitle** der Frontmatter-Section eines Themas muss identisch mit dem zugehörigen Ordnernamen sein.
 * Es wird empfohlen zu jeder Technologie ein Icon im PNG-/JPEG-Format zu hinterlegen, um die UI ansprechender zu gestalten.
 
 #### Technologie
-* Beschreibungen neuer Technologien sind im Ordner des jeweiligen Themas abzulegen. Analog zu jeder Technologie sollte es einen Ordner geben, welcher die Beschreibung zugehöriger Lektionen enthält.
+* Beschreibungen neuer **Technologien** sind im Ordner des jeweiligen Themas abzulegen. Analog zu jeder Technologie sollte es einen Ordner geben, welcher die Beschreibung zugehöriger Lektionen enthält.
 * Wie auch bei Themen müssen **pathTitle** und Ordnername identisch sein.
 * Für Technologien wird ebenfalls empfohlen ein PNG-/JPEG-Icon zu hinterlegen.
 
@@ -87,6 +87,6 @@ Genauere Anleitungen zur Erstellung der Dokumente sind den oben verlinkten Templ
 
 `Typ: Projektordner`
 
-* Projekte neuer Lektionen sind unter **Lektionen/{{Thema}}/{{Technologie}}/{{Lektion}}** abzulegen.
+* **Projekte** neuer Lektionen sind unter `Lektionen/{{Thema}}/{{Technologie}}/{{Lektion}}` abzulegen.
 * Im Root-Verzeichnis des Projektes sollte sich eine lecture.zip-Datei befinden, welche das gesamte Projekt enthält. Studierenden soll die Möglichkeit geboten werden, die Lektionen zu downloaden und auf dem eigenen Rechner auszuführen.
 * Lektionen, welche in der eingebetteten Stackblitz Instanz ausgeführt werden können, müssen über die Property `onlineIDE` in der Frontmatter Sektion extra gekennzeichnet werden.  Für alle anderen Lektionen muss eine Anleitung wie diese auf dem eigenen Rechner zu bearbeiten ist vorhanden sein. 
