@@ -44,9 +44,9 @@ Lektionen/
 .. .. .. .. lecture.zip
 
 Lektionen
-.. Frontend-Web-Entwicklung/
-.. .. React/
-.. .. .. Props/
+.. Frontend-Web-Entwicklung/                                  Thema
+.. .. React/                                                  Technologie
+.. .. .. Props/                                               Lektion
 .. .. .. .. src/
 .. .. .. .. lecture.zip
 .. .. .. .. package.json
@@ -61,20 +61,32 @@ Lektionen
 
 [`Typ: Markdown Datei`](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-* Beschreibungen und Bilder neuer **Themen** sind in der Root-Ebene und **Technologien** unterhalb des zugehörigen Themas abzulegen.
-* Beschreibungen neuer **Lektionen** müssen unterhalb der zugehörigen Technologie in einem Ordner mit dem Namen der Lektion abgelegt werden. 
-* Der jeweilige **Dateiname** sollte zur besseren Lesbarkeit identisch mit dem **pathTitle** sein.
-* Der **pathTitle** muss identisch mit dem zugehörigen Ordner sein. _z.B. das Thema Datenbanken in der Datei datenbanken.md muss den pathTitle datenbanken haben und die zugehörigen Technologien müssen im Ordner datenbanken liegen._
-* Bei Erstellung der Dateien muss sich an das Template, welches im Ordner der jeweiligen Ebene liegt, gehalten werden.
-* Die Anleitung für die jeweiligen Lektionen wird unter die Frontmatter Section des Lektionsdokuments geschrieben. Dabei kann ganz normal in Markdown geschrieben und alle zugehörigen Funktionen verwendet werden.
-* Zusätzlich zu den Markdown Dateien können für Themen und Technologien Icons in Form von PNG-/JPEG-Dateien hinterlegt werden.
+* Beschreibungen sind in Markdown anzufertigen. Templates für die Dateien der jeweiligen Ebene ([Thema](https://github.com/fabianhinz/learnToCode/blob/master/Katalog/thema.md.tmpl), [Technologie](https://github.com/fabianhinz/learnToCode/blob/master/Katalog/Thema/technologie.md.tmpl), [Lektion](https://github.com/fabianhinz/learnToCode/blob/master/Katalog/Thema/Technologie/Lektion/lektion.md.tmpl)) befinden sich im Katalog.
+* Dateinamen sind kleinzuschreiben, Ordnernamen groß.
+
+#### Thema
+* Beschreibungen neuer Themen sind auf Root-Ebene abzulegen. Analog zu jedem Thema sollte es einen Ordner geben, welcher die Beschreibungen zugehöriger Technologien und Lektionen enthält.
+* Der **pathTitle** der Frontmatter-Section eines Themas muss identisch mit dem zugehörigen Ordnernamen sein.
+* Es wird empfohlen zu jeder Technologie ein Icon im PNG-/JPEG-Format zu hinterlegen, um die UI ansprechender zu gestalten.
+
+#### Technologie
+* Beschreibungen neuer Technologien sind im Ordner des jeweiligen Themas abzulegen. Analog zu jeder Technologie sollte es einen Ordner geben, welcher die Beschreibung zugehöriger Lektionen enthält.
+* Wie auch bei Themen müssen **pathTitle** und Ordnername identisch sein.
+* Für Technologien wird ebenfalls empfohlen ein PNG-/JPEG-Icon zu hinterlegen.
+
+#### Lektionen
+* Beschreibungen neuer **Lektionen** sind in einem Ordner welcher sich unterhalb der zugehörigen Technologie befindet abzulegen.
+* Der **pathTitle** und Ordnername müssen auch hier identisch sein, mit dem Unterschied, dass sich die Beschreibung der Lektion im zugehörigen Ordner befindet.
+* Die Anleitung für die jeweiligen Lektionen wird in das Lektionsdokuments geschrieben. Dabei kann ganz normal in Markdown geschrieben und alle zugehörigen Funktionen verwendet werden.
+
+Genauere Anleitungen zur Erstellung der Dokumente sind den oben verlinkten Templates zu entnehmen.
 
 # Code für neue Lektionen hinterlegen
 
-[`Speicherort: Lektionen/{{Thema}}/{{Technologie}}/{{Lektion}}/...`](https://github.com/fabianhinz/learnToCode/tree/master/Lektionen)
+[`Speicherort: Lektionen/...`](https://github.com/fabianhinz/learnToCode/tree/master/Lektionen)
 
 `Typ: Projektordner`
 
-* Code für Lektionen muss unter **Lektionen/Thema/Technologie/Lektion** abgelegt werden.
-* Im Root-Verzeichnis des Projektes sollte sich eine lecture.zip-Datei welche das gesamte Projekt enthält befinden, damit Studierende die Lektion bei Bedarf auf dem eigenen Rechner ausführen können.
-* Lektionen zum Thema **Front-End-Webentwicklung** können in der eingebetteten Stackblitz Instanz bearbeitet werden. Für alle anderen Lektionen muss eine Anleitung wie diese auf dem eigenen Rechner zu bearbeiten ist vorhanden sein. Soll die Lektion online editierbar sein, muss die Property `onlineIDE` in der Frontmatter Sektion der Lektion auf `stackblitz` gesetzt werden.
+* Projekte neuer Lektionen sind unter **Lektionen/{{Thema}}/{{Technologie}}/{{Lektion}}** abzulegen.
+* Im Root-Verzeichnis des Projektes sollte sich eine lecture.zip-Datei befinden, welche das gesamte Projekt enthält. Studierenden soll die Möglichkeit geboten werden, die Lektionen zu downloaden und auf dem eigenen Rechner auszuführen.
+* Lektionen welche in der eingebetteten Stackblitz Instanz ausgeführt werden können müssen über die Property `onlineIDE` in der Frontmatter Sektion extra gekennzeichnet werden.  Für alle anderen Lektionen muss eine Anleitung wie diese auf dem eigenen Rechner zu bearbeiten ist vorhanden sein. 
