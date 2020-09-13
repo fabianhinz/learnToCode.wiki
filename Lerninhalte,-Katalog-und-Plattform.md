@@ -43,7 +43,7 @@ Lektionen/
 .. .. .. .. Projekt Dateien
 .. .. .. .. lecture.zip
 
-Lektionen
+Lektionen/
 .. Frontend-Web-Entwicklung/                                  Thema
 .. .. React/                                                  Technologie
 .. .. .. Props/                                               Lektion
@@ -77,7 +77,7 @@ Lektionen
 #### Lektionen
 * Beschreibungen neuer **Lektionen** sind in einem Ordner welcher sich unterhalb der zugehörigen Technologie befindet abzulegen.
 * Der **pathTitle** und Ordnername müssen auch hier identisch sein, mit dem Unterschied, dass sich die Beschreibung der Lektion im zugehörigen Ordner befindet.
-* Die Anleitung für die jeweiligen Lektionen wird in das Lektionsdokuments geschrieben. Dabei kann ganz normal in Markdown geschrieben und alle zugehörigen Funktionen verwendet werden.
+* Die Anleitung für die jeweiligen Lektionen wird in das Lektionsdokument geschrieben. Dabei kann ganz normal Markdown geschrieben und alle zugehörigen Funktionen verwendet werden.
 
 Genauere Anleitungen zur Erstellung der Dokumente sind den oben verlinkten Templates zu entnehmen.
 
@@ -89,4 +89,4 @@ Genauere Anleitungen zur Erstellung der Dokumente sind den oben verlinkten Templ
 
 * Projekte neuer Lektionen sind unter **Lektionen/{{Thema}}/{{Technologie}}/{{Lektion}}** abzulegen.
 * Im Root-Verzeichnis des Projektes sollte sich eine lecture.zip-Datei befinden, welche das gesamte Projekt enthält. Studierenden soll die Möglichkeit geboten werden, die Lektionen zu downloaden und auf dem eigenen Rechner auszuführen.
-* Lektionen welche in der eingebetteten Stackblitz Instanz ausgeführt werden können müssen über die Property `onlineIDE` in der Frontmatter Sektion extra gekennzeichnet werden.  Für alle anderen Lektionen muss eine Anleitung wie diese auf dem eigenen Rechner zu bearbeiten ist vorhanden sein. 
+* Lektionen, welche in der eingebetteten Stackblitz Instanz ausgeführt werden können, müssen über die Property `onlineIDE` in der Frontmatter Sektion extra gekennzeichnet werden.  Für alle anderen Lektionen muss eine Anleitung wie diese auf dem eigenen Rechner zu bearbeiten ist vorhanden sein. 
