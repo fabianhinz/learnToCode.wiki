@@ -1,8 +1,8 @@
 # Welcome to the learnToCode wiki!
 
-- Das Konzept der Lernplattform ist [hier](https://github.com/fabianhinz/learnToCode/blob/master/Konzept/Entwicklung%20einer%20Lernplattform.pptx) hochgeladen
-- Eine Übersicht der Ordnerstruktur ist [hier](https://github.com/fabianhinz/learnToCode/blob/master/README.md) zu finden
-- Der Quickstart zur Entwicklung an der Plattform selbst ist im [Plattformverzeichnis](https://github.com/fabianhinz/learnToCode/blob/master/Plattform/README.md) abgelegt.
+- Das Konzept der Lernplattform ist [`hier`](https://github.com/fabianhinz/learnToCode/blob/master/Konzept/Entwicklung%20einer%20Lernplattform.pptx) hochgeladen
+- Eine Übersicht der Ordnerstruktur ist [`hier`](https://github.com/fabianhinz/learnToCode/blob/master/README.md) zu finden
+- Der Quickstart zur Entwicklung an der Plattform selbst ist im [`Plattformverzeichnis`](https://github.com/fabianhinz/learnToCode/blob/master/Plattform/README.md) abgelegt.
 
 ___
 
