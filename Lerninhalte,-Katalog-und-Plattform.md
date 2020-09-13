@@ -4,33 +4,55 @@
 * Die Generierung der jeweiligen Routes in der Webanwendung erfolgt dynamisch anhand der zur Verfügung gestellten Markdown Dateien unter Katalog/... .
 * Die Pfade zu den Projekten der jeweiligen Lektionen werden ebenfalls automatisch aus der unter Lektionen/... hinterlegten Ordnerstruktur abgeleitet.
 
-#### Beispiel Beschreibung der Lerninhalte
+#### Beschreibung der Lerninhalte
 
 ```
-Katalog
-.. Frontend-Web-Entwicklung.md
-.. Frontend-Web-Entwicklung
-.. .. React.md                     
-.. .. React
-.. .. .. Props
-.. .. .. .. Props.md
+Katalog/
+.. Thema/
+.. thema.md
+.. .. Technologie/
+.. .. technologie.md
+.. .. .. Lektion/
+.. .. .. .. lektion.md
+
+
+Katalog/                                                      
+.. Frontend-Web-Entwicklung/                                  Thema                               
+.. frontend-Web-Entwicklung.md                               
+.. .. React/                                                  Technologie                                     
+.. .. react.md                                               
+.. .. .. Props/                                               Lektion
+.. .. .. .. props.md                                         
 ```
 
 #### zugehörige URI
 
 ```
+https://learn2code-hska.web.app/Thema/Technologie/Lektion
+
 https://learn2code-hska.web.app/Front-End-Webentwicklung/React/Props
 ```
 
 #### zugehörige Lektion
 
 ```
-Lektionen
-.. Frontend-Web-Entwicklung
-.. .. React
-.. .. .. Props
+Lektionen/
+.. Thema/
+.. .. Technologie/
+.. .. .. Lektion/
+.. .. .. .. Projekt Dateien
 .. .. .. .. lecture.zip
-.. .. .. .. {{Projekt Dateien}}
+
+Lektionen
+.. Frontend-Web-Entwicklung/
+.. .. React/
+.. .. .. Props/
+.. .. .. .. src/
+.. .. .. .. lecture.zip
+.. .. .. .. package.json
+.
+.
+.
 ```
 
 # Beschreibung neuer Lerninhalte hinzufügen
@@ -39,7 +61,7 @@ Lektionen
 
 [`Typ: Markdown Datei`](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-* Beschreibungen neuer **Themen** sind in der Root-Ebene und **Technologien** unterhalb des zugehörigen Themas abzulegen.
+* Beschreibungen und Bilder neuer **Themen** sind in der Root-Ebene und **Technologien** unterhalb des zugehörigen Themas abzulegen.
 * Beschreibungen neuer **Lektionen** müssen unterhalb der zugehörigen Technologie in einem Ordner mit dem Namen der Lektion abgelegt werden. 
 * Der jeweilige **Dateiname** sollte zur besseren Lesbarkeit identisch mit dem **pathTitle** sein.
 * Der **pathTitle** muss identisch mit dem zugehörigen Ordner sein. _z.B. das Thema Datenbanken in der Datei datenbanken.md muss den pathTitle datenbanken haben und die zugehörigen Technologien müssen im Ordner datenbanken liegen._
